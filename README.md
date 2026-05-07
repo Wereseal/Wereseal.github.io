@@ -1,1 +1,0 @@
-# Wereseal.github.io
